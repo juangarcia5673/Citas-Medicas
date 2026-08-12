@@ -1,0 +1,9 @@
+Cardiología;Dr. Juan Pérez
+Cardiología;Dra. María Torres
+Pediatría;Dr. Luis Gómez
+Pediatría;Dra. Ana Ramírez
+Dermatología;Dr. Carlos Vera
+Dermatología;Dra. Sofía Cedeño
+Traumatología;Dr. Pedro Salinas
+Ginecología;Dra. Lucía Andrade
+

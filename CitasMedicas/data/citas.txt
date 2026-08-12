@@ -1,0 +1,4 @@
+
+Pediatría;Dra. Ana Ramírez;Bryan Gomez;11/8/2026;08:15
+Cardiología;Dr. Juan Pérez;Juan Beltran;14/04/2026;14:15
+Cardiología;Dr. Juan Pérez;Luis Lopez;14/04/2026;08:15
